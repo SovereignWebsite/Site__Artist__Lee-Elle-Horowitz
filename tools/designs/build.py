@@ -139,32 +139,26 @@ def hel(L, c, cls=''):
     return f'<span{c_} lang="he" dir="rtl">{c}</span>' if not he_on(L) else f'<span{c_}>{c}</span>'
 def credit_line(L, i=1):
     return f'<p class="credit-line">{L["credit"] if i == 1 else L["credit2"]}</p>'
-def wall(L):
-    en = not he_on(L)
-    return (f'<div class="wall" dir="rtl" role="img" aria-label="{L["wall_label"]}">' + ''.join(
-        f'<span class="w" style="--i:{n}"><b lang="he">{c}</b>' + (f'<small lang="en-GB">{nm}</small>' if en else '') + '</span>' for n, (c, nm) in enumerate(ALEFBET)) + '</div>')
 
-# ---------- 1 Alef-bet: her photo seen through a huge alef ----------
+# ---------- 1 Alef-bet: her photo seen through a huge alef; one letter per section (Lee-Elle, 16 Dec: no alphabet wall, approach and background as one section) ----------
 def alef(L):
     H = L['h']; en = not he_on(L)
     def sec(i, title, inner, cls=''):
         c, n = ALEFBET[i]
         return f'<section class="sec {cls}" aria-labelledby="s{i}"><div class="sec-head">{hel(L, c, "sec-g")}' + (f'<span class="sec-n">{n}</span>' if en else '') + f'</div><div class="sec-body"><h2 id="s{i}">{title}</h2>{inner}</div></section>'
     tiles = '<ul class="tiles">' + ''.join(f'<li>{hel(L, c, "tile-g")}' + (f'<span class="tile-n">{n}</span>' if en else '') + f'<span class="tile-t">{t}</span></li>' for (c, n), t in zip(ALEFBET, L['lessons'])) + '</ul>'
-    stats = '<ul class="stats">' + ''.join(f'<li><strong>{a}</strong><span>{b}</span></li>' for a, b in L['stats']) + '</ul>'
     fmt = '<ul class="fmt">' + ''.join(f'<li>{icon(k)}<strong>{a}</strong><span>{b}</span></li>' for k, a, b in L['fmt']) + '</ul>'
     who = '<ul class="who">' + ''.join(f'<li><strong>{a}</strong><span>{b}</span></li>' for a, b in L['who']) + '</ul>'
     return (brand(L, jump(L)) + '<main id="main">\n' + draft(L) +
       f'<section class="hero" aria-labelledby="h1"><div class="alef-photo" role="img" aria-label="{L["alt"]}"><span class="alef-g" aria-hidden="true">א</span></div>'
       f'<div class="hero-text"><p class="eyebrow">{L["eyebrow"]}</p><h1 id="h1">{L["title_a"]} <span>{L["title_b"]}</span></h1><p class="lead">{L["lead"]}</p>' + cta(L) + '</div></section>\n' +
-      credit_line(L) + facts(L) + wall(L) + stats +
+      credit_line(L) + facts(L) +
       sec(0, H['about'], paras(L['about']) + who) +
       sec(1, H['lessons'], f'<p class="hint">{L["ab_hint"]}</p>' + tiles, 'wide') +
       f'<blockquote class="quote"><p>{L["quote"]}</p><footer>{L["name"]}</footer></blockquote>' +
-      sec(2, H['approach'], f'<p class="big">{L["approach"]}</p>') +
-      sec(3, H['quals'], '<ul class="ticks">' + ''.join(f'<li>{icon("check")}<span>{q}</span></li>' for q in L['quals']) + '</ul>') +
-      sec(4, H['fmt'], fmt) +
-      sec(5, H['music'], f'<p>{L["music_note"]}</p>' + '<ul class="music">' + ''.join(f'<li>{icon("note")}{m}</li>' for m in L['music']) + '</ul>', 'music') +
+      sec(2, H['approach'], f'<p class="big">{L["approach"]}</p><h3>{H["quals"]}</h3>' + '<ul class="ticks">' + ''.join(f'<li>{icon("check")}<span>{q}</span></li>' for q in L['quals']) + '</ul>') +
+      sec(3, H['fmt'], fmt) +
+      sec(4, H['music'], f'<p>{L["music_note"]}</p>' + '<ul class="music">' + ''.join(f'<li>{icon("note")}{m}</li>' for m in L['music']) + '</ul>', 'music') +
       f'<section class="end" aria-labelledby="end"><span class="end-g" lang="he" dir="rtl" aria-hidden="true">ת</span><h2 id="end">{L["ab_end"]}</h2><p>{L["ab_end_p"]}</p>' + cta(L) + '</section></main>\n')
 
 # ---------- 2 Conversation: no hero, start talking ----------

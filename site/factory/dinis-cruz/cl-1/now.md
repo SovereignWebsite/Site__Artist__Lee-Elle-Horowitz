@@ -4,6 +4,11 @@
 - 2026-12-16: took over from b.site.lee-elle-horowitz@SWS. Own key published (d3869ee, signing sha256:4595a81c1c4694fe). tools/check.sh and phone axe (light and dark) pass.
 - No changes to the site since 25 November apart from files seeded from SovereignWebsite__IaC (848afec to d5a485a).
 
+## 16 Dec: Lee-Elle's first feedback (relayed by Dinis in this session)
+- She likes Alef-bet best, with its lettered sections, and the Notebook for being concise; she wants Alef-bet's sections with the Notebook's conciseness.
+- Done on Alef-bet (English and Hebrew): removed the 22-letter alphabet wall under the first screen ("unnecessary"); removed the stats band (it repeated the qualifications); gimel (Teaching approach) and dalet (Qualifications and background) were "the same thing", so they are one section, gimel, with the qualifications in two columns; Lesson format is now dalet and Music he. Tighter spacing; format cards two across on a phone. Page height 4,836 to 4,162 px on a computer, 7,645 to 6,288 px on a phone. Bet (Hebrew lessons can include) kept as she asked.
+- Design screenshots, tour images and both PDFs refreshed; the tour's Alef-bet slide no longer mentions the wall.
+
 ## State of the site
 - Live as a draft at https://lee-elle-horowitz.artist.sovereignweb.site (HTTPS since 25 November).
 - Five designs (Alef-bet as home, Conversation, Three tenses, The stage, Notebook), each in English and Hebrew; design chooser; /start/, /admin/, /tour/ with two decks and PDFs.

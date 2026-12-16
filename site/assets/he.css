@@ -1,6 +1,6 @@
 /* Hebrew pages: right to left, Hebrew system fonts, and the few places where a design used left/right instead of start/end. */
 body{font-family:var(--he-sans)}
-h1,h2,h3,.stats strong,.quote p{font-family:var(--he-serif)}
+h1,h2,h3,.quote p{font-family:var(--he-serif)}
 .d-the-stage,.d-notebook{font-family:var(--he-serif)}
 .hero h1 span,.quote p,.with,.future .big,.scenes span,.conj{font-style:normal}
 .eyebrow,.sec-n,.presents,.act-n,.act h3,.interval,.rule,.label-k,.t-label,.tense h3,.journey strong{letter-spacing:.02em}

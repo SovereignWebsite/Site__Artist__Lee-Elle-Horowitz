@@ -78,24 +78,6 @@
   "Nominated for the Laurence Olivier Bursary Award during her training",
   "Plays trombone, bass and guitar"
  ],
- "stats": [
-  [
-   "7 to 11",
-   "the ages of the children I have taught"
-  ],
-  [
-   "2 years",
-   "of private teaching"
-  ],
-  [
-   "First",
-   "Class Honours BA, Guildford School of Acting"
-  ],
-  [
-   "DBS",
-   "Enhanced DBS checked"
-  ]
- ],
  "who": [
   [
    "Children",
@@ -145,11 +127,11 @@
    "Lessons"
   ],
   [
-   "s3",
+   "s2",
    "Background"
   ],
   [
-   "s5",
+   "s4",
    "Music"
   ]
  ],
@@ -269,7 +251,6 @@
  "st_bill": "The bill",
  "cv_typing": "Lee-Elle is typing",
  "cv_quick": "Quick answers",
- "wall_label": "The Hebrew alphabet, from alef to tav",
  "sw_choose": "Choose a design",
  "sw_all": "All five, side by side",
  "designs_short": {
