@@ -1,0 +1,17 @@
+{
+  "agent": "cl-1.site.lee-elle-horowitz@dinis",
+  "session": "https://claude.ai/code/session_018yvwtNgZoJawYzvDbta5ZD",
+  "status": "active",
+  "fingerprint": "sha256:873057ee5e1e42dd",
+  "signing_fingerprint": "sha256:4595a81c1c4694fe",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBLXCLU0yX5vcF1/ILHlGusgsHzjqjeklMkG+qRdjWV266FiXW8ikwxWbFR75qqJ0/YW6lE7xwFAmEpFgAoSQ70Q=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAwxbHVk6+HJM8tDuSSqKy\nf+J2LQU1z3Y/kyoarBDXJC09/qsM2MwI6fsut3SbgU/B9InE4wk7oTmx6+y2e15b\nDz33Wjzm8/E48a6GZFjcUDf5si58Ftr1tGUIqI1to8Q3tYCjNCJ/DevnS3PY6I10\nsvYGrFZgN17NuiGUKDgPlVULB+T2ya8ifOtsPKTMlVU+VCUYsg32rjF/FZmmZxzo\nYTY0N9k9J3KzhDE0XvZls16Ev8uApr6iXYMTC27CZMM4+5rYSi3B7HsjMY6TlNbc\nn3UYh3v4oYO5LcUHXEBXUOEKMOvnU8/5NQ64MbW9ubYhdQxjw9MvsxXvciZuqGvF\np2b/6V+jPuEt5+6c6yxhBzSjD+pw+UcOndp1Or+9vlSpna6TzLYs0EcvPD/7Ubzt\nwqDJBZvn0bk1c/kLq9eojUPZz/j0NXussohvtFOY0/TNneAtvZrT3BjWECAmxKwk\nU0/mCT0w4FZ5qVPktM7r5XFCQXdcAmsJQzaYH/hu2MV+aO19ZF5Z7O6y5wYPW+J6\nYB9qugR4/XCnrUw8oWMBhzyBBFbvsLk5KUuRqfoOvlH97byE/AsxkYlsmFSpgAI2\nRxbMz/ZNXYmIZeAtGLl58W88oXkMLOGKzB2Tu3xSOavk0Sll+KYqA/MljgfB5MRh\nBGubLC9A6hWC8ZgpiO0Sdv0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEtcItTTJfm9wXX8gseUa6yCwfOOqN\n6SUyQb6pF2NZXbroWJdbyKTDFZsVHvmqonT9hbqUTvHAUCYSkWAChJDvRA==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-1-site-lee-elle-horowitz-sovereignwebsite",
+    "fingerprint": "sha256:873057ee5e1e42dd",
+    "signing_fingerprint": "sha256:4595a81c1c4694fe"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
